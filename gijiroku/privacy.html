@@ -9,17 +9,17 @@
 <body>
 <header>
   <h1>プライバシーポリシー</h1>
-  <p class="lead">AI議事録（App Store での名前：AI文字起こし - 会議の議事録。以下「本アプリ」） ／ <a href="#en">English</a></p>
+  <p class="lead">AI議事録（App Store・Google Play での名前：AI文字起こし - 会議の議事録。iPhone 版と Android 版があります。以下「本アプリ」） ／ <a href="#en">English</a></p>
 </header>
 
 <h2>1. はじめに</h2>
 <p>本アプリは、利用者のプライバシーを尊重します。このページでは、本アプリがどの情報を、何のために、どこへ送り、どれくらいの間保存するかを説明します。</p>
 
 <h2>2. 端末の中に保存される情報</h2>
-<p>録音、文字起こし、議事録、会議の名前とメモ、単語帳、設定は、お使いの iPhone の中に保存されます。開発者がその内容を見ることはできません。</p>
+<p>録音、文字起こし、議事録、会議の名前とメモ、単語帳、設定は、お使いの iPhone または Android 端末の中に保存されます。開発者がその内容を見ることはできません。</p>
 
 <h2>3. ログイン</h2>
-<p>文字起こしと議事録づくりには、Apple または Google でのログインが必要です。</p>
+<p>文字起こしと議事録づくりには、Apple または Google でのログインが必要です（Android 版は Google のみ）。</p>
 <ul>
   <li><b>Apple でサインイン：</b>名前とメールアドレスは求めません。Apple が発行する、本アプリ専用の利用者 ID だけを受け取ります。</li>
   <li><b>Google でログイン：</b>名前とメールアドレスは求めません。Google が発行する利用者 ID だけを受け取ります。</li>
@@ -39,18 +39,18 @@
 <h2>5. サーバーに保存する情報</h2>
 <ul>
   <li>利用者 ID、残り時間、使った時間と日時の記録（内容は含みません）</li>
-  <li>購入の記録（Apple の取引 ID、商品、購入日、期限）</li>
+  <li>購入の記録（Apple または Google Play の取引 ID・注文番号、商品、購入日、期限）</li>
   <li>ログインを続けるための情報（暗号化したもの、最長180日）</li>
-  <li>通知を届けるための宛先（処理中の間だけ）</li>
+  <li>通知を届けるための宛先（iPhone 版のみ。処理中の間だけ）</li>
   <li>エラーの記録（不具合の調査のため。30日で消えます）</li>
 </ul>
 <p>アプリの「設定」＞「アカウントを削除」で、これらをすべて消せます。ただし、無料分を何度も受け取れないよう、削除した利用者 ID の印だけを残します。</p>
 
 <h2>6. 通知</h2>
-<p>許可した場合だけ、文字起こしや議事録ができたことを Apple の通知の仕組み（APNs）でお知らせします。通知には会議の名前が入ります。</p>
+<p>許可した場合だけ、文字起こしや議事録ができたことをお知らせします。iPhone 版は Apple の通知の仕組み（APNs）を使います。Android 版は、処理中だけアプリがサーバーに進み具合を問い合わせ、端末の中で通知を出します（外部の通知サービスは使いません）。通知には会議の名前が入ります。</p>
 
 <h2>7. 購入について</h2>
-<p>チャージとサブスクリプションの購入は Apple の App Store を通じて行われます。開発者が支払い情報を受け取ることはありません。</p>
+<p>チャージとサブスクリプションの購入は、Apple の App Store または Google Play を通じて行われます。購入を確かめるため、Google Play の購入では購入トークンをサーバーに送り、Google に問い合わせます。開発者が支払い情報（カード番号など）を受け取ることはありません。</p>
 
 <h2>8. 広告・利用状況の解析について</h2>
 <p>本アプリは広告を表示しません。開発者が利用状況を解析するツール（アクセス解析、クラッシュ収集など）も使用していません。トラッキングも行いません。</p>
@@ -71,21 +71,21 @@
 
 <header id="en" style="border:none;margin-top:24px">
   <h1>Privacy Policy</h1>
-  <p class="lead">AI Gijiroku (the "App")</p>
+  <p class="lead">AI Gijiroku (the "App", for iPhone and Android)</p>
 </header>
 <h2>1. On your device</h2>
-<p>Recordings, transcripts, minutes, meeting titles and notes, glossaries and settings are stored on your iPhone. The developer cannot see them.</p>
+<p>Recordings, transcripts, minutes, meeting titles and notes, glossaries and settings are stored on your iPhone or Android device. The developer cannot see them.</p>
 <h2>2. Sign-in</h2>
-<p>Transcription requires signing in with Apple or Google. The App does not request your name or email address; it only receives a user ID issued by Apple or Google, used solely to manage your remaining time and purchases.</p>
+<p>Transcription requires signing in with Apple or Google (Google only on Android). The App does not request your name or email address; it only receives a user ID issued by Apple or Google, used solely to manage your remaining time and purchases.</p>
 <h2>3. Transcription and minutes</h2>
 <p>When you request a transcript or minutes, the recording (in pieces of about 10 minutes), the meeting title and notes, glossary terms and, when regenerating minutes, the transcript are sent to the developer's server (Amazon Web Services, Tokyo region), which sends them to the OpenAI API. OpenAI states that it does not use API data for training and may keep it for up to 30 days for abuse monitoring. The server deletes recordings as soon as they are transcribed (within one day at the latest) and deletes transcripts and minutes as soon as the App receives them (within two days at the latest). The developer never looks at their content.</p>
 <h2>4. Data kept on the server</h2>
-<p>Your user ID, remaining time, a log of time used (without content), purchase records, sign-in tokens (encrypted, up to 180 days), the notification address while a job is running, and error logs (30 days). You can delete all of this with Settings &gt; Delete account; only a marker of the deleted user ID is kept so that the free time is not granted again.</p>
+<p>Your user ID, remaining time, a log of time used (without content), purchase records (Apple or Google Play transaction or order IDs, product, dates), sign-in tokens (encrypted, up to 180 days), the notification address while a job is running (iPhone only), and error logs (30 days). You can delete all of this with Settings &gt; Delete account; only a marker of the deleted user ID is kept so that the free time is not granted again.</p>
 <h2>5. Notifications, purchases, ads and analytics</h2>
-<p>If you allow it, the App notifies you through Apple Push Notification service when a job is done; the notification contains the meeting title. Purchases are handled by Apple; the developer never receives payment details. The App shows no ads, uses no analytics or crash-reporting tools and does not track you. The App does not knowingly collect information from children under 13. Please get the consent of participants before recording a meeting.</p>
+<p>If you allow it, the App notifies you when a job is done; the notification contains the meeting title. On iPhone this uses Apple Push Notification service; on Android the App checks the server while a job is running and shows the notification on the device without any third-party push service. Purchases are handled by Apple or Google Play; for Google Play purchases the purchase token is sent to the server to verify it with Google. The developer never receives payment details. The App shows no ads, uses no analytics or crash-reporting tools and does not track you. The App does not knowingly collect information from children under 13. Please get the consent of participants before recording a meeting.</p>
 <h2>6. Contact</h2>
 <p><a href="mailto:blogoica1+gijiroku@gmail.com">blogoica1+gijiroku@gmail.com</a></p>
 
-<footer>最終更新日：2026年12月17日 ／ Last updated: 17 December 2026 ／ <a href="./">AI議事録 サポート</a></footer>
+<footer>最終更新日：2026年12月19日 ／ Last updated: 19 December 2026 ／ <a href="./">AI議事録 サポート</a></footer>
 </body>
 </html>

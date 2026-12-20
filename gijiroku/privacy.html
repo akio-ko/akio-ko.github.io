@@ -19,7 +19,7 @@
 <p>録音、文字起こし、議事録、会議の名前とメモ、単語帳、設定は、お使いの iPhone または Android 端末の中に保存されます。開発者がその内容を見ることはできません。</p>
 
 <h2>3. ログイン</h2>
-<p>文字起こしと議事録づくりには、Apple または Google でのログインが必要です（Android 版は Google のみ）。</p>
+<p>ChatGPT での文字起こしと議事録づくりには、Apple または Google でのログインが必要です（Android 版は Google のみ）。iPhone 版の「Apple の文字起こし」だけを使う場合、ログインは要りません。</p>
 <ul>
   <li><b>Apple でサインイン：</b>名前とメールアドレスは求めません。Apple が発行する、本アプリ専用の利用者 ID だけを受け取ります。</li>
   <li><b>Google でログイン：</b>名前とメールアドレスは求めません。Google が発行する利用者 ID だけを受け取ります。</li>
@@ -27,7 +27,8 @@
 <p>この利用者 ID は、残り時間と購入を管理するためだけに使います。</p>
 
 <h2>4. 文字起こしと議事録づくり</h2>
-<p>文字起こしや議事録を頼むと、次の情報を開発者のサーバー（Amazon Web Services の東京リージョン）へ送ります。</p>
+<p><b>Apple の文字起こし（iPhone 版）：</b>Apple の音声認識を使い、端末の中だけで文字起こしします。録音はサーバーにも Apple にも送りません（初めて使う言語のときは、文字起こし用のデータを Apple からダウンロードします）。</p>
+<p><b>ChatGPT の文字起こしと議事録づくり：</b>文字起こしや議事録を頼むと、次の情報を開発者のサーバー（Amazon Web Services の東京リージョン）へ送ります。</p>
 <ul>
   <li>録音（10分ほどに分けたもの）</li>
   <li>会議の名前、テーマ・参加者のメモ、単語帳の言葉</li>
@@ -42,6 +43,7 @@
   <li>購入の記録（Apple または Google Play の取引 ID・注文番号、商品、購入日、期限）</li>
   <li>ログインを続けるための情報（暗号化したもの、最長180日）</li>
   <li>通知を届けるための宛先（iPhone 版のみ。処理中の間だけ）</li>
+  <li>無料版で広告を見てもらった議事録の回数と、広告を見た日時・その日の本数（内容は含みません）</li>
   <li>エラーの記録（不具合の調査のため。30日で消えます）</li>
 </ul>
 <p>アプリの「設定」＞「アカウントを削除」で、これらをすべて消せます。ただし、無料分を何度も受け取れないよう、削除した利用者 ID の印だけを残します。</p>
@@ -52,8 +54,16 @@
 <h2>7. 購入について</h2>
 <p>チャージとサブスクリプションの購入は、Apple の App Store または Google Play を通じて行われます。購入を確かめるため、Google Play の購入では購入トークンをサーバーに送り、Google に問い合わせます。開発者が支払い情報（カード番号など）を受け取ることはありません。</p>
 
-<h2>8. 広告・利用状況の解析について</h2>
-<p>本アプリは広告を表示しません。開発者が利用状況を解析するツール（アクセス解析、クラッシュ収集など）も使用していません。トラッキングも行いません。</p>
+<h2>8. 広告について</h2>
+<p>無料版では、Google LLC の広告サービス「Google AdMob」を使って広告を表示します（議事録の回数をもらうための動画広告と、会議の画面の下の広告）。サブスクリプションの利用中、チャージの残りがある間は、広告を表示しません。</p>
+<p>広告を表示するため、AdMob は端末の広告 ID（iPhone の IDFA、Android の広告 ID）、IP アドレス、端末やアプリの情報、広告の表示やタップの記録などを集めることがあります。録音、文字起こし、議事録の内容が広告のために使われることはありません。</p>
+<ul>
+  <li>iPhone 版は、App Tracking Transparency（「トラッキングの許可」）の確認を出しません。そのため IDFA は使われません。</li>
+  <li>ヨーロッパなど同意が必要な地域では、広告を表示する前に Google の同意画面を出します。</li>
+  <li>Android の広告 ID は、端末の「設定」＞「プライバシー」＞「広告」から削除やリセットができます。</li>
+</ul>
+<p>詳しくは <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Google の広告に関するポリシー</a>と <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>をご覧ください。</p>
+<p>開発者が利用状況を解析するツール（アクセス解析、クラッシュ収集など）は使用していません。</p>
 
 <h2>9. 録音する方へのお願い</h2>
 <p>会議を録音するときは、参加者の了解を得てください。</p>
@@ -76,16 +86,17 @@
 <h2>1. On your device</h2>
 <p>Recordings, transcripts, minutes, meeting titles and notes, glossaries and settings are stored on your iPhone or Android device. The developer cannot see them.</p>
 <h2>2. Sign-in</h2>
-<p>Transcription requires signing in with Apple or Google (Google only on Android). The App does not request your name or email address; it only receives a user ID issued by Apple or Google, used solely to manage your remaining time and purchases.</p>
+<p>Transcription and minutes with ChatGPT require signing in with Apple or Google (Google only on Android); Apple transcription on iPhone does not. The App does not request your name or email address; it only receives a user ID issued by Apple or Google, used solely to manage your remaining time and purchases.</p>
 <h2>3. Transcription and minutes</h2>
-<p>When you request a transcript or minutes, the recording (in pieces of about 10 minutes), the meeting title and notes, glossary terms and, when regenerating minutes, the transcript are sent to the developer's server (Amazon Web Services, Tokyo region), which sends them to the OpenAI API. OpenAI states that it does not use API data for training and may keep it for up to 30 days for abuse monitoring. The server deletes recordings as soon as they are transcribed (within one day at the latest) and deletes transcripts and minutes as soon as the App receives them (within two days at the latest). The developer never looks at their content.</p>
+<p><b>Apple transcription (iPhone):</b> transcribed entirely on your device with Apple's speech recognition. The recording is not sent to the developer's server or to Apple (the language data is downloaded from Apple the first time a language is used).</p>
+<p><b>ChatGPT transcription and minutes:</b> when you request a transcript or minutes, the recording (in pieces of about 10 minutes), the meeting title and notes, glossary terms and, when regenerating minutes, the transcript are sent to the developer's server (Amazon Web Services, Tokyo region), which sends them to the OpenAI API. OpenAI states that it does not use API data for training and may keep it for up to 30 days for abuse monitoring. The server deletes recordings as soon as they are transcribed (within one day at the latest) and deletes transcripts and minutes as soon as the App receives them (within two days at the latest). The developer never looks at their content.</p>
 <h2>4. Data kept on the server</h2>
-<p>Your user ID, remaining time, a log of time used (without content), purchase records (Apple or Google Play transaction or order IDs, product, dates), sign-in tokens (encrypted, up to 180 days), the notification address while a job is running (iPhone only), and error logs (30 days). You can delete all of this with Settings &gt; Delete account; only a marker of the deleted user ID is kept so that the free time is not granted again.</p>
-<h2>5. Notifications, purchases, ads and analytics</h2>
-<p>If you allow it, the App notifies you when a job is done; the notification contains the meeting title. On iPhone this uses Apple Push Notification service; on Android the App checks the server while a job is running and shows the notification on the device without any third-party push service. Purchases are handled by Apple or Google Play; for Google Play purchases the purchase token is sent to the server to verify it with Google. The developer never receives payment details. The App shows no ads, uses no analytics or crash-reporting tools and does not track you. The App does not knowingly collect information from children under 13. Please get the consent of participants before recording a meeting.</p>
+<p>Your user ID, remaining time, a log of time used (without content), purchase records (Apple or Google Play transaction or order IDs, product, dates), sign-in tokens (encrypted, up to 180 days), the notification address while a job is running (iPhone only), the number of minutes credits earned by watching ads on the free plan with the time and daily count of ads watched (without content), and error logs (30 days). You can delete all of this with Settings &gt; Delete account; only a marker of the deleted user ID is kept so that the free time is not granted again.</p>
+<h2>5. Notifications, purchases and ads</h2>
+<p>If you allow it, the App notifies you when a job is done; the notification contains the meeting title. On iPhone this uses Apple Push Notification service; on Android the App checks the server while a job is running and shows the notification on the device without any third-party push service. Purchases are handled by Apple or Google Play; for Google Play purchases the purchase token is sent to the server to verify it with Google. The developer never receives payment details. On the free plan, the App shows ads through Google AdMob (Google LLC): rewarded video ads for minutes credits and an ad at the bottom of the meeting screen. No ads are shown while a subscription is active or top-up time remains. To show ads, AdMob may collect the device's advertising ID, IP address, device and app information, and records of ad views and taps. The content of recordings, transcripts and minutes is never used for ads. The iPhone version does not ask for App Tracking Transparency permission, so the IDFA is not used. In regions that require consent, such as Europe, Google's consent form is shown before ads. See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's advertising policies</a>. The App uses no analytics or crash-reporting tools of its own. The App does not knowingly collect information from children under 13. Please get the consent of participants before recording a meeting.</p>
 <h2>6. Contact</h2>
 <p><a href="mailto:blogoica1+gijiroku@gmail.com">blogoica1+gijiroku@gmail.com</a></p>
 
-<footer>最終更新日：2026年12月19日 ／ Last updated: 19 December 2026 ／ <a href="./">AI議事録 サポート</a></footer>
+<footer>最終更新日：2026年12月20日 ／ Last updated: 20 December 2026 ／ <a href="./">AI議事録 サポート</a></footer>
 </body>
 </html>

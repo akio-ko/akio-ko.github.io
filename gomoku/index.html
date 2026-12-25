@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五目並べ サポート</title>
+<meta name="description" content="昭和風の五目並べアプリのサポートページ。遊び方を図と画面の写真で説明しています。">
+<link rel="stylesheet" href="../style.css">
+<style>
+/* 遊び方の図と画面の写真 */
+.figs { display: grid; gap: 14px; margin: 14px 0; }
+.three { grid-template-columns: repeat(3, 1fr); }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+figcaption { font-size: .9rem; line-height: 1.6; margin-top: 6px; }
+.step { display: grid; grid-template-columns: 210px 1fr; gap: 20px; align-items: start; margin: 18px 0 30px; }
+.step img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.step h3 { margin-top: 0; }
+.toc { padding: 12px 16px 12px 34px; border: 1px solid rgba(128,128,128,.3); border-radius: 12px; }
+@media (max-width: 560px) {
+  .three { grid-template-columns: 1fr; }
+  .three figure { display: grid; grid-template-columns: 46% 1fr; gap: 12px; align-items: center; }
+  .three figcaption { margin: 0; }
+  .step { grid-template-columns: 40% 1fr; gap: 14px; }
+  .big { grid-template-columns: 1fr; }
+  .big img { max-width: 300px; margin: 0 auto; }
+  .step ul, .step ol { padding-left: 1.3em; margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>五目並べ サポート</h1>
+  <p class="lead">昔ながらの五目並べを、30段階の相手や近くの友だちと遊べるアプリです。</p>
+</header>
+
+<ul class="toc">
+  <li><a href="#rule">ルール</a></li>
+  <li><a href="#play">アプリの使い方</a></li>
+  <li><a href="#tips">勝つためのコツ</a></li>
+  <li><a href="#foul">禁じ手</a></li>
+  <li><a href="#friend">友だちと遊ぶ</a></li>
+  <li><a href="#faq">よくあるご質問</a></li>
+  <li><a href="#contact">お問い合わせ</a></li>
+</ul>
+
+<h2 id="rule">ルール</h2>
+<p>黒と白が交互に1つずつ石を打ち、<b>先に五つ並べた方が勝ち</b>です。黒が先に打ちます。並べる向きは、縦・横・ななめのどれでもかまいません。</p>
+<div class="figs three">
+  <figure><img src="win-yoko.svg" width="360" height="280" alt="黒石が横に五つ並び、赤い線が引かれた盤の図"><figcaption><b>横</b>に五つで黒の勝ち</figcaption></figure>
+  <figure><img src="win-tate.svg" width="360" height="280" alt="黒石が縦に五つ並び、赤い線が引かれた盤の図"><figcaption><b>縦</b>に五つで黒の勝ち</figcaption></figure>
+  <figure><img src="win-naname.svg" width="360" height="280" alt="黒石がななめに五つ並び、赤い線が引かれた盤の図"><figcaption><b>ななめ</b>に五つで黒の勝ち</figcaption></figure>
+</div>
+<p>打つ所がなくなったら引き分けです。</p>
+
+<h2 id="play">アプリの使い方</h2>
+
+<div class="step">
+  <img src="title.webp" width="640" height="1391" alt="はじめの画面。続きから、ひとりで遊ぶ、友だちと通信対戦、一台をふたりで囲む、のボタンが並んでいる">
+  <div>
+    <h3>1. 遊び方を選ぶ</h3>
+    <ul>
+      <li><b>ひとりで遊ぶ</b>：コンピュータと対局します。</li>
+      <li><b>友だちと通信対戦</b>：それぞれのスマートフォンで対局します。</li>
+      <li><b>一台をふたりで囲む</b>：1台の画面で、交互に打ちます。</li>
+      <li><b>続きから</b>：途中でやめた対局があるときに出ます（通信対戦を除く）。</li>
+    </ul>
+  </div>
+</div>
+
+<div class="step">
+  <img src="level.webp" width="640" height="1391" loading="lazy" alt="相手を選ぶ画面。十級から二十段までの木札が並び、初段が選ばれている">
+  <div>
+    <h3>2. 相手を選ぶ</h3>
+    <p>相手は<b>十級から二十段までの30段階</b>です。はじめての方は十級からどうぞ。</p>
+    <p>黒（先手）と白（後手）、禁じ手のあり・なしもここで選び、「対局を始める」を押します。</p>
+    <p>十一段からは、上の相手ほど1手に長く考えます。二十段は最長で30秒ほどです。</p>
+  </div>
+</div>
+
+<div class="step big">
+  <img src="ghost.webp" width="640" height="936" loading="lazy" alt="対局の画面。赤い四角で囲まれた半透明の黒石が仮に置かれ、打つボタンが赤く光っている">
+  <div>
+    <h3>3. 石を打つ</h3>
+    <ol>
+      <li>盤にさわると赤い線が出ます。指をすべらせて、置きたい所に合わせます。</li>
+      <li>指を離すと、<b>赤い四角の中に仮の石</b>が出ます。</li>
+      <li>もう一度さわるか、<b>「打つ」</b>を押すと決まります。</li>
+    </ol>
+    <p>赤い点のある石が、いちばん新しい石です。「待った」で手を戻せます（通信対戦を除く）。</p>
+    <p>設定の「打ち方」を「すぐ打つ」にすると、指を離した所にそのまま打てます。</p>
+  </div>
+</div>
+
+<h2 id="tips">勝つためのコツ</h2>
+<p>自分の形を作るだけでなく、<b>相手の「三」と「四」を見落とさない</b>ことが大切です。</p>
+<div class="figs three">
+  <figure><img src="three.svg" width="360" height="200" alt="黒石が三つ並び、両どなりに赤い丸の印がある図"><figcaption><b>三</b>：両側が空いた三つ並び。放っておくと次に両側の空いた四になり、止められません。早めに止めます。</figcaption></figure>
+  <figure><img src="four.svg" width="360" height="200" alt="黒石が四つ並び、両どなりに赤い丸の印がある図"><figcaption><b>両側の空いた四</b>：赤い丸のどちらに打っても五つになるので、片方を止められても勝てます。</figcaption></figure>
+  <figure><img src="four-three.svg" width="360" height="280" alt="赤い点の付いた黒石によって、横の四つ並びと縦の三つ並びが同時にできている図"><figcaption><b>四三（しさん）</b>：赤い点の石で、四と三を同時に作る勝ち方。四を止められたら、三を伸ばします。</figcaption></figure>
+</div>
+
+<h2 id="foul">禁じ手</h2>
+<p>五目並べは、先に打つ黒が有利です。そこで「禁じ手あり」を選ぶと、<b>黒だけ</b>が次の3つの手を打てなくなります。図の赤い×が、打てない所です。</p>
+<div class="figs three">
+  <figure><img src="foul-33.svg" width="360" height="280" alt="横と縦に三が同時にできる場所に、赤いバツ印がある図"><figcaption><b>三三（さんさん）</b>：両側の空いた三を、同時に2つ作る手</figcaption></figure>
+  <figure><img src="foul-44.svg" width="360" height="280" alt="横と縦に四が同時にできる場所に、赤いバツ印がある図"><figcaption><b>四四（しし）</b>：四を、同時に2つ作る手</figcaption></figure>
+  <figure><img src="foul-over.svg" width="360" height="280" alt="黒石が六つ並ぶ場所に、赤いバツ印がある図"><figcaption><b>長連（ちょうれん）</b>：六つ以上並べる手</figcaption></figure>
+</div>
+<div class="step big">
+  <img src="foul.webp" width="640" height="612" loading="lazy" alt="禁じ手ありの対局の盤を大きくした写真。黒が打てない2か所に赤いバツ印が出ている">
+  <div>
+    <h3>打てない所はアプリが教えます</h3>
+    <p>黒の番になると、打てない所に<b>赤い×</b>が出ます。覚えていなくても、うっかり打つことはありません。</p>
+    <p>ちょうど五つ並ぶときは、同時に禁じ手の形になっても打てて、黒の勝ちです。白に禁じ手はなく、六つ以上並べても勝ちになります。</p>
+    <p>「禁じ手なし」では、黒も六つ以上で勝ちになります。</p>
+  </div>
+</div>
+
+<h2 id="friend">友だちと遊ぶ</h2>
+<div class="step big">
+  <img src="friend.webp" width="640" height="771" loading="lazy" alt="友だちと通信対戦の画面。名前の欄と、部屋を作る、部屋に入る、のボタンがある">
+  <div>
+    <ol>
+      <li>ふたりとも「友だちと通信対戦」を開き、必要なら名前を入れます。</li>
+      <li>ひとりが<b>「部屋を作る」</b>、もうひとりが<b>「部屋に入る」</b>を押し、<b>同じつなぎ方</b>を選びます。</li>
+      <li>入る人は、出てきた部屋を選びます。</li>
+      <li>部屋を作った人が「対局を始める」を押します。</li>
+    </ol>
+    <p>「もう一局」を押すと、黒と白が入れかわります。</p>
+  </div>
+</div>
+<ul>
+  <li><b>Bluetooth</b>：iPhone どうし、または Android どうしで遊べます。Wi‑Fi のない場所でも使えます。</li>
+  <li><b>同じWi‑Fi</b>：iPhone と Android でも遊べます。スマートフォンのテザリングでもつながります。</li>
+</ul>
+
+<h2 id="faq">よくあるご質問</h2>
+
+<h3>インターネットにつながっていなくても遊べますか？</h3>
+<p>遊べます。コンピュータとの対局も、近くの友だちとの対局も、インターネットを使いません。インターネットを使うのは、広告を表示するときだけです。</p>
+
+<h3>友だちとうまくつながりません</h3>
+<ul>
+  <li>ふたりが<b>同じつなぎ方</b>を選んでいるか</li>
+  <li>iPhone と Android で遊ぶときは、「同じWi‑Fi」を選び、ふたりとも同じ Wi‑Fi につながっているか</li>
+  <li>Bluetooth と Wi‑Fi がオンになっているか</li>
+  <li>はじめて使うときに出る「ローカルネットワーク」「Bluetooth」「付近のデバイス」の許可を、許可しているか（あとから端末の「設定」でも変えられます）</li>
+</ul>
+<p>「同じWi‑Fi」で部屋が見つからないときは、部屋を作った人の画面に出るアドレスを、入る人の画面に入れてもつながります。お店などの Wi‑Fi では、端末どうしの通信が止められていることがあります。</p>
+
+<h3>相手がなかなか打ちません</h3>
+<p>十一段からの相手は、上の段ほど長く考えます。「考え中」の横に秒数が出ている間は、そのままお待ちください。早く打つ相手がよいときは、十段までをお選びください。</p>
+
+<h3>段位はどうすれば上がりますか？</h3>
+<p>勝った中でいちばん上の相手が、あなたの段位になります。負けても下がりません。</p>
+
+<h3>広告はいつ出ますか？</h3>
+<p>対局を3回始めるごとに1回ほど、全画面の広告が出ます。通信対戦では、つないでいる間は出ません。</p>
+
+<h3>成績はどこに保存されますか？</h3>
+<p>お使いの端末の中に保存されます。アプリを削除すると、成績も消えます。</p>
+
+<h3>アカウント登録は必要ですか？</h3>
+<p>必要ありません。ログインも会員登録もなく、すぐに遊べます。</p>
+
+<h2 id="contact">お問い合わせ</h2>
+<p>遊び方のご質問、不具合のご連絡、ご要望は、こちらまでお願いします。<br>
+<a href="mailto:blogoica1+gomoku@gmail.com">blogoica1+gomoku@gmail.com</a></p>
+<p>不具合のご連絡のときは、<b>お使いの機種（例：iPhone 17、Pixel 9）</b>、<b>iOS または Android のバージョン</b>、<b>どんな場面で起きたか</b>を書いていただけると、原因が分かりやすく助かります。</p>
+
+<h2>プライバシーポリシー</h2>
+<p><a href="privacy.html">五目並べ プライバシーポリシー</a></p>
+
+<footer>最終更新日：2026年12月25日 ／ <a href="../">アプリのサポート一覧</a></footer>
+</body>
+</html>
